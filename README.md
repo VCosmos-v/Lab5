@@ -73,21 +73,21 @@
 
 ### Тестирование
 
+Загрузка базы данных
 <img width="812" height="286" alt="image" src="https://github.com/user-attachments/assets/41259e8e-d0e8-4af6-816e-008959b23b94" />
 
-
+Просмотри базы данных
 <img width="600" height="614" alt="image" src="https://github.com/user-attachments/assets/dca52afe-d563-4fbe-af7c-5075ffaad9f5" />
 <img width="1537" height="1089" alt="image" src="https://github.com/user-attachments/assets/a221351b-e101-4bc4-9075-e2a2e72637e4" />
 
-
+Добавление элемента и сохранение
 <img width="634" height="525" alt="image" src="https://github.com/user-attachments/assets/b1998cbf-9e1d-4acd-822d-37b0ca1d5638" />
 <img width="821" height="274" alt="image" src="https://github.com/user-attachments/assets/00bcf185-68a5-4e35-bd24-86efbb6c1e18" />
 <img width="724" height="167" alt="image" src="https://github.com/user-attachments/assets/70916f5d-23fe-48dd-9218-fc123f878666" />
 
-
+Удаление элемента и сохранение
 <img width="548" height="278" alt="image" src="https://github.com/user-attachments/assets/8913ee69-f266-42e3-9497-88e3291aecd9" />
 <img width="481" height="106" alt="image" src="https://github.com/user-attachments/assets/60901b94-ae99-45a0-9481-c242b1f61d47" />
-
 
 
 1 запрос
